@@ -1,9 +1,9 @@
-VERSION=0.5
+VERSION=1
 INSTALL=/usr/bin/install -c
 
-mandir?=${DESTDIR}/opt/flaccda/man
+mandir?=${DESTDIR}/usr/local/man
 man1dir?=$(mandir)/man1
-bindir?=${DESTDIR}/opt/flaccda/bin
+bindir?=${DESTDIR}/usr/local/bin
 profile?=${DESTDIR}/etc/profile.d
 
 .PHONY:
@@ -11,12 +11,12 @@ profile?=${DESTDIR}/etc/profile.d
 
 .PHONY: tar
 tar:
-	@cd .. && tar czvf flaccda-$(VERSION).tar.gz \
-	flaccda-$(VERSION)/{ChangeLog,flaccda.{spec,SlackBuild},slack-desc,makefile,NOTICE,README,version.sh,src/{flaccda,mp3cda,stripmb},man/flaccda.1,flaccda.sh}
+	tar czf flaccda-$(VERSION).tar.gz \
+	{ChangeLog,flaccda.{spec,SlackBuild},slack-desc,makefile,NOTICE,version.sh,src/{flaccda,mp3cda,stripmb},man/flaccda.1,flaccda.sh}
 
 .PHONY: rpm
 rpm: tar
-	@cd .. && rpmbuild -ta flaccda-$(VERSION).tar.gz
+	rpmbuild -ta flaccda-$(VERSION).tar.gz
 
 install:
 	$(INSTALL) -d -m 755 $(bindir)

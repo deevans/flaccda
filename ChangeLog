@@ -1,3 +1,13 @@
+2026.12.29 <sinuhe@gnu.org>
+
+* Don't use explicit copyright dates
+* This log references past releases, and so this is the last entry, a
+  duplicate of the GitHub log
+* Install to /usr/local/, not /opt/
+* Switch to GPL 2+
+* I never did like point release numbers; the next release will start with 1
+* Fix SlackBuild man path and use distinct exit numbers
+
 2013.02.23 <sinuhe@gnu.org>
 
 * Ensure errors and warnings are sent to STDERR.

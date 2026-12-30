@@ -1,4 +1,4 @@
-#Copyright 2009 David Egan Evans
+#Copyright David Egan Evans
 #
 # This software is provided 'as-is', without any express or implied
 # warranty. In no event will the authors be held liable for any damages

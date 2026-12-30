@@ -12,6 +12,6 @@ flaccda: converted to Free Lossless Audio Codec (FLAC) or MPEG-1 Audio Layer 3
 flaccda: (MP3) format, adding metadata from CDDB, and renaming the resulting
 flaccda: files accordingly. stripmb normalizes FLAC MusicBrainz metadata.
 flaccda:
-flaccda: http://oberon07.com/flaccda/
+flaccda: https://github.com/deevans/
 flaccda:
 flaccda:

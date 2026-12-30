@@ -1,3 +1,3 @@
-MANPATH=${MANPATH}:/opt/flaccda/man
-PATH=${PATH}:/opt/flaccda/bin
+MANPATH=${MANPATH}:/usr/local/man
+PATH=${PATH}:/usr/local/bin
 export MANPATH PATH
