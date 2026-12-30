@@ -62,7 +62,7 @@ memusic() {
 # Only 99 tracks are available.
 # Any quote characters in a title will escape the variable.
 tag() {
-	if cddb_query -P http read > /tmp/metaenc1.$$ 2>/dev/null
+	if cddb_query -qs gnudb.gnudb.org -p 8880 read > /tmp/metaenc1.$$
 	then
 		GENRE="$(grep Genre /tmp/metaenc1.$$ | \
 			cut -d: -f 2 |  awk '{sub(/^ +/, ""); print}')"
